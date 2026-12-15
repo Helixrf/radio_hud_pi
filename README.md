@@ -17,7 +17,7 @@ decodes digital modes, and mirrors everything to a web browser on your network.
 > · [Using the HUD](https://docs.helixrf.com/helixrf-hud-raspberry-pi/latest/using/)
 > · [Updates](https://docs.helixrf.com/helixrf-hud-raspberry-pi/latest/firmware/)
 >
-> 🛒 **Licence:** [HelixRF shop](https://helixrf.com/shop/)
+> 🛒 **Licence:** [HelixRF External USB Radio Display App for Raspberry Pi](https://helixrf.com/product/helixrf-hud-raspberry-pi/)
 
 > [!NOTE]
 > **No release yet.** The first SD card image is being prepared. Watch this repository
@@ -36,7 +36,7 @@ Looking for the version for ready-made ESP32-P4 touch displays? See
 | **Storage** | microSD card, 16 GB or more |
 | **Screen** | Any HDMI monitor or TV (layouts for 1024 × 600, 1280 × 800 and 1920 × 1080; other sizes are scaled), micro-HDMI to HDMI cable |
 | **Input** | USB mouse (on-screen keyboard; a USB touch screen also works) |
-| **Radio** | A compatible radio connected over USB. Please check the compatible radios in the [product description](https://helixrf.com/shop/). |
+| **Radio** | A compatible radio connected over USB. Please check the compatible radios in the [product description](https://helixrf.com/product/helixrf-hud-raspberry-pi/). |
 | **Network** | WiFi (2.4 or 5 GHz) or a network cable |
 
 ## Files
