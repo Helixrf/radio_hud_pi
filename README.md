@@ -19,10 +19,6 @@ decodes digital modes, and mirrors everything to a web browser on your network.
 >
 > 🛒 **Licence:** [HelixRF External USB Radio Display App for Raspberry Pi](https://helixrf.com/product/helixrf-hud-raspberry-pi/)
 
-> [!NOTE]
-> **No release yet.** The first SD card image is being prepared. Watch this repository
-> (**Watch → Custom → Releases**) to be told when it is out.
-
 Looking for the version for ready-made ESP32-P4 touch displays? See
 [Helixrf/radio_hud](https://github.com/Helixrf/radio_hud).
 
