@@ -36,7 +36,7 @@ Looking for the version for ready-made ESP32-P4 touch displays? See
 | **Storage** | microSD card, 16 GB or more |
 | **Screen** | Any HDMI monitor or TV (layouts for 1024 × 600, 1280 × 800 and 1920 × 1080; other sizes are scaled), micro-HDMI to HDMI cable |
 | **Input** | USB mouse (on-screen keyboard; a USB touch screen also works) |
-| **Radio** | Icom **IC-7300** and other Icom CI-V radios over USB (CI-V for control, USB audio for RX). Yaesu/Kenwood CAT support is in development. |
+| **Radio** | A compatible radio connected over USB. Please check the compatible radios in the [product description](https://helixrf.com/shop/). |
 | **Network** | WiFi (2.4 or 5 GHz) or a network cable |
 
 ## Files
