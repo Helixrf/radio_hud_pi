@@ -22,6 +22,11 @@ decodes digital modes, and mirrors everything to a web browser on your network.
 Looking for the version for ready-made ESP32-P4 touch displays? See
 [Helixrf/radio_hud](https://github.com/Helixrf/radio_hud).
 
+> [!TIP]
+> **WSJT-X on your Windows PC?** The free [HelixRF Link](https://github.com/Helixrf/helixrf-link)
+> program connects WSJT-X to the HUD over your network: audio, frequency and PTT.
+> [How to use it](https://docs.helixrf.com/helixrf-hud-raspberry-pi/latest/helixrf-link/)
+
 ---
 
 ## Hardware
@@ -81,7 +86,8 @@ before by itself. More: [Updates](https://docs.helixrf.com/helixrf-hud-raspberry
 **Premium (activation code)**
 - Decoders: CW, FT8, FT4, RTTY
 - Web live display (HUD mirror in the browser)
-- Network radio server (connect wfview as if the radio were on the LAN)
+- Network radio server: use WSJT-X on your PC with [HelixRF Link](https://github.com/Helixrf/helixrf-link),
+  or connect wfview as if the radio were on the LAN
 
 Unlicensed HUDs get a short preview of the premium features after each power-on. A
 14-day free trial is built in (**Settings → Licence**).
